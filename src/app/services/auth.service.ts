@@ -9,7 +9,7 @@ export class AuthService {
   constructor(private http: HttpClient) { }
 
   // apiUrl = 'http://localhost:5000'
-  apiUrl = 'http://32.236.173.68:5000/get'
+  apiUrl = 'http://32.236.173.68:5000'
   getUserDetails() {
     return this.http.get(`${this.apiUrl}/get`)
   }
